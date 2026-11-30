@@ -6,7 +6,7 @@ Single-page portfolio. Static HTML + CSS, no framework, no build step, no JavaSc
 
 - `index.html` : the whole site
 - `styles.css` : all styling ("Scorecard" design: cream paper, green ink, red stamp)
-- `assets/Jake_Young_Resume.docx` : downloadable resume (keep in sync with `~/Desktop/jake_young_resume_FINAL.docx`)
+- `assets/Jake_Young_Resume.pdf` : downloadable resume (V6 Data Analyst Reviewed, from agent-relay `assets/Jake_Young_Resume_V6_Data_Analyst_Reviewed.pdf.b64`)
 - `PRODUCT.md` : design/product brief the site was built against
 
 ## Preview locally
